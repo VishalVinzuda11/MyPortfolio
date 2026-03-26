@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishal Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- font style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,300&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        emailjs.init("bF9eCh9_g-WSuCgXP");
+      })();
+    </script>
+  </head>
+
+  <body>
+    <nav id="navbar">
+      <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+      <h2 class="logo">Vishal</h2>
+
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-container">
+        <img
+          src="img/WhatsApp Image 2026-03-26 at 10.50.29 AM.jpeg"
+          class="profile"
+        />
+
+        <div>
+          <h1 id="hero-text"></h1>
+
+          <p class="tagline">
+            <i><b>Turning ideas into</b></i>
+            <span
+              ><b><b>interactive experiences</b></b></span
+            >
+          </p>
+
+          <p class="sub"><b>Code. Design. Innovate.</b></p>
+
+          <!-- ✅ MOVE BUTTONS HERE -->
+          <div class="hero-buttons">
+            <a href="#contact" class="btn primary">Contact Me</a>
+            <a href="resume.pdf" class="btn secondary" target="_blank"
+              >Resume</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-container">
+        <!-- LEFT SIDE (TEXT) -->
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>
+            I am a passionate Python Full Stack Developer with a strong interest
+            in building scalable, efficient, and user-friendly web applications.
+            I specialize in developing complete web solutions using Python for
+            backend development and modern technologies like HTML, CSS, and
+            JavaScript for creating responsive and interactive user interfaces.
+          </p>
+
+          <p>
+            I have hands-on experience working with frameworks such as Django /
+            Flask, and I am comfortable designing RESTful APIs, handling
+            databases, and implementing secure authentication systems. I enjoy
+            solving real-world problems through clean and optimized code.
+          </p>
+        </div>
+
+        <!-- RIGHT SIDE (ICONS) -->
+        <div class="about-icons">
+          <a href="https://github.com/VishalVinzuda11"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="https://www.linkedin.com/in/vishalvinzuda11/"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-instagram"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience">
+      <h2>Experience</h2>
+
+      <div class="experience-container">
+        <div class="exp-card">
+          <h3>Python Full Stack Developer</h3>
+          <span>2025 - Present</span>
+          <p>
+            Working on full stack web applications using Python, Django, and
+            modern frontend technologies. Built scalable APIs and responsive UI.
+          </p>
+        </div>
+
+        <div class="exp-card">
+          <h3>Web Developer Intern</h3>
+          <span>2024</span>
+          <p>
+            Developed responsive websites using HTML, CSS, and JavaScript.
+            Improved UI/UX and optimized performance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="education">
+      <h2>Education</h2>
+
+      <div class="education-container">
+        <div class="edu-card">
+          <h3>B.E. Information Technology</h3>
+          <span>Government Engineering College, Bhavnagar</span>
+          <p>2022 - 2026</p>
+        </div>
+
+        <div class="edu-card">
+          <h3>Higher Secondary (12th)</h3>
+          <span>Gujarat Board</span>
+          <p>Completed with Science Stream</p>
+        </div>
+
+        <div class="edu-card">
+          <h3>Secondary School (10th)</h3>
+          <span>Gujarat Board</span>
+          <p>Completed with distinction</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <div class="skills-row">
+        <div class="skill">
+          <img src="img/python.png" alt="" />
+          <p>Python</p>
+        </div>
+
+        <div class="skill">
+          <img src="img/html-5.png" alt="" />
+          <p>HTML5</p>
+        </div>
+
+        <div class="skill">
+          <img src="img/css-3.png" alt="" />
+          <p>CSS3</p>
+        </div>
+
+        <div class="skill">
+          <img src="img/js.png" alt="" />
+          <p>JavaScript</p>
+        </div>
+
+        <div class="skill">
+          <img src="img/django.png" alt="" />
+          <p>Django</p>
+        </div>
+
+        <div class="skill">
+          <img src="img/database.png" alt="" />
+          <p>MongoDB</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+      <h2>Projects</h2>
+      <br />
+      <div class="project-grid">
+        <div class="card">
+          <img src="img/image1.png" class="project-img" />
+          <h3>Attendance System</h3>
+          <p>Face recognition based system using MERN stack.</p>
+          <button>View Project</button>
+        </div>
+
+        <div class="card">
+          <img src="img/image2.png" class="project-img" />
+          <h3>Blog App</h3>
+          <p>Full stack blogging app with authentication.</p>
+          <button>View Project</button>
+        </div>
+
+        <div class="card">
+          <img src="img/image3.png" class="project-img" />
+          <h3>AI Voice Analyzer</h3>
+          <p>Speech to text and analysis system.</p>
+          <button>View Project</button>
+        </div>
+
+        <div class="card">
+          <img src="img/image.png" class="project-img" />
+          <h3>Diamond Marketing</h3>
+          <p>Diamond buying and selling website</p>
+          <button>View Project</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact Me</h2>
+
+      <div class="contact-container">
+        <!-- LEFT SIDE -->
+        <div class="contact-left">
+          <h3>Let's Connect</h3>
+
+          <p>Feel free to reach out for collaboration or any queries.</p>
+
+          <p>📧 Email: vishalvinzuda636@email.com</p>
+          <p>📞 Phone: +91 9664633458</p>
+          <p>📍 Location: Ahmedabad, Gujarat, India</p>
+
+          <!-- ICONS -->
+          <div class="contact-icons">
+            <a href="https://github.com/VishalVinzuda11"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://www.linkedin.com/in/vishalvinzuda11/"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href=""><i class="fab fa-twitter"></i></a>
+            <a href=""><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="contact-right">
+          <form>
+            <input
+              type="text"
+              placeholder="Your Name"
+              id="name"
+              name="name"
+              required
+            />
+            <input
+              type="email"
+              placeholder="Your Email"
+              id="email"
+              name="email"
+              required
+            />
+            <input
+              type="text"
+              placeholder="Subject"
+              id="subject"
+              name="subject"
+              required
+            />
+            <textarea placeholder="Your Message" id="msg" name="msg"></textarea>
+            <button type="submit" onclick="sendMail()">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
